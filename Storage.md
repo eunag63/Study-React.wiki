@@ -1,4 +1,4 @@
-# New Storage
+# React
 
 ### [JSX](https://bcoding-lab.tistory.com/312?category=978859)
 - 변수 안에 HTML을 담고 있는 것이다.
@@ -10,6 +10,8 @@
 
 ### Props는 Object로 전달
 - 컨포넌트로 데이터를 주고 받는다고 하면 전달 받은 함수의 파라미터는 Object이다.
+
+# Grammar
 
 ### [비구조화 할당 문법](https://bcoding-lab.tistory.com/314)
 - Object 안에 있는 값을 추출해서 변수 혹은 상수로 바로 선언해줄 수 있다.
